@@ -1,0 +1,25 @@
+# Maven build outputs
+**/target/
+.maven/
+*.class
+*.jar
+*.war
+*.ear
+
+# Node build outputs & packages
+**/node_modules/
+**/dist/
+.env*
+npm-debug.log*
+
+# IDE specific settings
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS specific files
+.DS_Store
+Thumbs.db
